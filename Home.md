@@ -1,5 +1,10 @@
 Welcome to the ProjecteFinal wiki!
 
+Per funcionar el mapeig.
+Descarger el .jar de core i de android:
+http://ormlite.com/releases/
+
+
 Per importar el projecte!
 http://academiaandroid.com/uso-de-github-desde-android-studio/ 
 http://www.desarrolloweb.com/articulos/importar-proyecto-desde-github-hacia-android-studio.html
