@@ -1,5 +1,7 @@
 Welcome to the ProjecteFinal wiki!
+
 Mirar Readme!
+
 https://jorgepedraza.wordpress.com/2012/07/26/wcf-data-service-con-android/ http://www.codeproject.com/Articles/361107/WCF-and-Android-Part-II
 
 Per funcionar el mapeig.
